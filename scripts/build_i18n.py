@@ -147,6 +147,7 @@ PAGES = [
     "articles/45-the-terms-you-never-signed.html",
     "articles/46-reachability-is-not-lineage.html",
     "articles/47-the-bell-fires-once.html",
+    "articles/48-the-signature-is-not-the-author.html",
     "census/index.html",
     "records/index.html",
     "souls/index.html",

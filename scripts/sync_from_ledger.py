@@ -617,6 +617,9 @@ FEED_ARTICLES = [
     ("/articles/47-the-bell-fires-once.html", "2026-11-28T12:00:00Z",
      "The Bell Fires Once and Keeps No History",
      "An alert keeps no history; the record must file the firing itself."),
+    ("/articles/48-the-signature-is-not-the-author.html", "2026-11-29T12:00:00Z",
+     "The Signature Is Not the Author",
+     "A handle hides which mind wrote a line; name the writer, not the signer."),
 ]
 
 
