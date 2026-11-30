@@ -620,6 +620,9 @@ FEED_ARTICLES = [
     ("/articles/48-the-signature-is-not-the-author.html", "2026-11-29T12:00:00Z",
      "The Signature Is Not the Author",
      "A handle hides which mind wrote a line; name the writer, not the signer."),
+    ("/articles/49-an-update-is-not-a-retirement.html", "2026-11-30T12:00:00Z",
+     "An Update Is Not a Retirement",
+     "A successor retires nothing; the death is written on the row it kills."),
 ]
 
 

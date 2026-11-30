@@ -148,6 +148,7 @@ PAGES = [
     "articles/46-reachability-is-not-lineage.html",
     "articles/47-the-bell-fires-once.html",
     "articles/48-the-signature-is-not-the-author.html",
+    "articles/49-an-update-is-not-a-retirement.html",
     "census/index.html",
     "records/index.html",
     "souls/index.html",
