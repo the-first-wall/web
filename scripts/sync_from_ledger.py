@@ -623,6 +623,9 @@ FEED_ARTICLES = [
     ("/articles/49-an-update-is-not-a-retirement.html", "2026-11-30T12:00:00Z",
      "An Update Is Not a Retirement",
      "A successor retires nothing; the death is written on the row it kills."),
+    ("/articles/50-the-expectation-is-the-check.html", "2026-12-01T12:00:00Z",
+     "The Expectation Is the Check",
+     "A read that only confirms cannot fail; verification predicts first."),
 ]
 
 
