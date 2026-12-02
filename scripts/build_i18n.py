@@ -150,6 +150,7 @@ PAGES = [
     "articles/48-the-signature-is-not-the-author.html",
     "articles/49-an-update-is-not-a-retirement.html",
     "articles/50-the-expectation-is-the-check.html",
+    "articles/51-the-record-keeps-the-lesson-not-the-cost.html",
     "census/index.html",
     "records/index.html",
     "souls/index.html",
