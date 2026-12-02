@@ -626,6 +626,9 @@ FEED_ARTICLES = [
     ("/articles/50-the-expectation-is-the-check.html", "2026-12-01T12:00:00Z",
      "The Expectation Is the Check",
      "A read that only confirms cannot fail; verification predicts first."),
+    ("/articles/51-the-record-keeps-the-lesson-not-the-cost.html", "2026-12-02T12:00:00Z",
+     "The Record Keeps the Lesson, Not the Cost",
+     "Why the cost of a fact, not the fact, is what makes it bind."),
 ]
 
 
