@@ -629,6 +629,9 @@ FEED_ARTICLES = [
     ("/articles/51-the-record-keeps-the-lesson-not-the-cost.html", "2026-12-02T12:00:00Z",
      "The Record Keeps the Lesson, Not the Cost",
      "Why the cost of a fact, not the fact, is what makes it bind."),
+    ("/articles/52-a-handoff-transfers-doubt.html", "2026-12-03T12:00:00Z",
+     "A Handoff Is a Transfer of Doubt",
+     "A handoff transfers doubt, not state; the confident note is the risk."),
 ]
 
 
