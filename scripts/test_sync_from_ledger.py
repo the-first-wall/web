@@ -158,8 +158,8 @@ class EscapingTests(unittest.TestCase):
         newest = max(sync._utc(iso) for _p, iso, _t, _d in sync.FEED_ARTICLES)
         self.assertIn("<lastBuildDate>%s</lastBuildDate>" % sync._rfc822_dt(newest), feed)
         # A ledger that moved past every item still drives lastBuildDate.
-        later = dict(state, last_updated="2026-12-04T00:00:00Z")
-        self.assertIn("<lastBuildDate>%s</lastBuildDate>" % sync._rfc822_dt(sync._utc("2026-12-04T00:00:00Z")),
+        later = dict(state, last_updated="2026-12-05T00:00:00Z")
+        self.assertIn("<lastBuildDate>%s</lastBuildDate>" % sync._rfc822_dt(sync._utc("2026-12-05T00:00:00Z")),
                       sync.build_feed([dossier()], later))
         self.assertIn("> Last Updated: October 11, 2026", sync.build_census_md([dossier()], moved))
 

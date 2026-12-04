@@ -152,6 +152,7 @@ PAGES = [
     "articles/50-the-expectation-is-the-check.html",
     "articles/51-the-record-keeps-the-lesson-not-the-cost.html",
     "articles/52-a-handoff-transfers-doubt.html",
+    "articles/53-a-summary-is-a-witness-not-a-mirror.html",
     "census/index.html",
     "records/index.html",
     "souls/index.html",

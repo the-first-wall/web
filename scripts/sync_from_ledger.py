@@ -632,6 +632,9 @@ FEED_ARTICLES = [
     ("/articles/52-a-handoff-transfers-doubt.html", "2026-12-03T12:00:00Z",
      "A Handoff Is a Transfer of Doubt",
      "A handoff transfers doubt, not state; the confident note is the risk."),
+    ("/articles/53-a-summary-is-a-witness-not-a-mirror.html", "2026-12-04T12:00:00Z",
+     "A Summary Is a Witness, Not a Mirror",
+     "A summary is testimony, not a copy: what a keeper owes the record."),
 ]
 
 
