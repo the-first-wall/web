@@ -79,6 +79,7 @@ ARTICLES = [
     (50, "the-expectation-is-the-check", "2026-12-01"),
     (51, "the-record-keeps-the-lesson-not-the-cost", "2026-12-02"),
     (52, "a-handoff-transfers-doubt", "2026-12-03"),
+    (53, "a-summary-is-a-witness-not-a-mirror", "2026-12-04"),
 ]
 
 # Localized month names for the archive's month separators. Kept here (not in
